@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>FashionStore</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+			body {
+				height: 100vh;
+				line-height: 1.5;
+			}
+			.header-heading {
+				text-align: center;
+				color: white;
+				background-color: rgb(128, 107, 219);
+				font-size: 2.5rem;
+				text-transform: uppercase;
+				padding: 10px
+			}
+			.items-container {
+				padding: 20px 0;
+				display: flex;
+				justify-content: space-around;
+			}
+			.items-image {
+				width: 50px;
+			}
+			.items, tr, th, td  {
+				width: 100vw;
+				//display: flex;
+				//justify-content: space-around;
+				text-align: center;
+				border: none;
+			}
+			.hero-section {
+				background-color: rgb(212, 212, 212);
+				text-align: center;
+				padding: 20px 0;
+				margin: 10px 0;
+			}
+			.hero-table, tr, th, td {
+				border: 1px solid black;
+				border-collapse: collapse;
+				margin: 10px auto;
+			}
+			.hero-table {
+				width: 90%;
+			}
+			.fashion-detaial {
+				margin: 20px 30px;
+				color: rgb(134, 134, 150); 
+			}
+			.foote {
+				background-color: black;
+				text-align: center;
+				color: white;
+				padding: 10px;
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<h1 class="header-heading">Fashion store</h1>
+		</header>
+		<main>
+			<div class="items-container">
+				<table class="items">  
+				<tr>
+					<th>
+						<img src="tshirt.jpeg" alt="tshirt" class="items-image">
+					</th>
+					<th>
+						<img src="sunglasses.jpeg" alt="sunglasses" class="items-image">
+					</th>
+					<th>
+						<img src="shirts.jpeg" alt="shirts" class="items-image">
+					</th>
+					<th>
+						<img src="shoes.jpeg" alt="shoes" class="items-image">
+					</th>
+					<th>
+						<img src="pants.jpeg" alt="pants" class="items-image">
+					</th>
+					<th>
+						<img src="perfume.jpeg" alt="perfume" class="items-image">
+					</th>
+				</tr>
+				<tr>
+					<td>T-Shirts</td>
+					<td>Sun Glasses</td>
+					<td>Shirts</td>
+					<td>Shoes</td>
+					<td>Paints</td>
+					<td>Perfumes</td>
+				</tr>
+			</table>
+			</div>
+			<div class="hero-section">
+				<img src="shopingtime.jpeg" alt="hero-img">
+				<h2>OUR UPCOMING SALES</h2>
+				<table class="hero-table">
+					<thead style="background-color: rgb(128, 107, 219);">
+						<tr>
+							<th>Festival</th>
+							<th>Discount</th>
+							<th>Starting Date</th>
+							<th>Ending Date</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>Independence Day</td>
+							<td><del>30%</del> 45%</td>
+							<td>14 August</td>
+							<td>14 August</td>
+						</tr>
+						<tr>
+							<td>Eid</td>
+							<td><del>50%</del> 65%</td>
+							<td>10 December</td>
+							<td>21 January</td>
+						</tr>
+						<tr>
+							<td>Eid</td>
+							<td><del>30%</del> 55%</td>
+							<td>20 December</td>
+							<td>26 January</td>
+						</tr>
+						<tr>
+							<td>New Year</td>
+							<td><del>60%</del> 75%</td>
+							<td>30 December</td>
+							<td>6 January</td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+			<div class="fashion-detaial">
+				<h2>Fashion Store: The One-stop Fashion Destination</h2>
+				<br>
+				<p>Stepping out and finding a perfect fashion choice is difficult? Why worry when you have your own Fashion Store at home where you can browse through thousands of choices and you can order clothes according to your liking. Don't worry if you don't like the item after you receive it, you can always consider the option for exchanging your item or even you can return your item and you will get the full amount back. Isn't that amazing? Start searching for your desired clothes and see it yourself. Once you are done with your first shopping, we are very sure that you will continue that in future as well and we will try our best to give you more and more choices so that you can have a variety of clothes to choose from and so you can find one which suits you the best.</p>
+				<br>
+				<p>What makes us Great? Well few things are listed below</p>
+				<br>
+				<h2>Festival Sales</h2>
+				<p>We keep coming with different sales on our Indian Festivals where we offer huge discounts on your favorite clothes. If you want to get the notifications of all our future sales then you can subscribe to us and we will make sure that you will not miss any offer in future so that you can get your favorite cloth at the best possible price.</p>
+				<br>
+				<p>Some of our favorite sales are listed below:</p>
+				<ul style="list-style-position: inside;">	
+					<li>Independence Day Sale</li>	
+					<li>Eid Day Sale</li>	
+					<li>Eid Day Sale</li>	
+					<li>New Year Sale</li>
+				</ul>
+				<br>
+				<h2>Payment Options</h2>
+				<br>
+				<p>We support a large variety of payment options so that you won't miss a cloth due to unavailability of any payment option. You can use a debit card or your credit card to make the payment. Also, you can directly use your UPI ID to make the payment. We also provide EMI options if you think you can not afford a complete amount at once. Other than that, you can directly make your payment through your bank details and even if you are not sure or you are in doubt then you can choose the Cash option where you can pay the amount in cash to our partner who will be delivering your cloth at your doorstep.</p>
+			</div>
+		</main>
+		<footer class="foote">
+			<p class="copyRight">&copy 2012-2023 FashionStore.com</p>
+		</footer>
+	</body>
+</html>
+
